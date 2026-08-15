@@ -1,0 +1,1 @@
+# psychic6-winner
